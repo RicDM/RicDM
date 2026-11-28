@@ -1,0 +1,87 @@
+<svg width="100%" viewBox="0 0 1200 320" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- Fluted Glass Beams (Portfolio Signature) -->
+    <pattern id="flutedBeams" width="72" height="320" patternUnits="userSpaceOnUse">
+      <rect x="0" y="0" width="2" height="320" fill="#FFB800" fill-opacity="0.035" />
+      <rect x="36" y="0" width="2" height="320" fill="#FFFFFF" fill-opacity="0.02" />
+    </pattern>
+
+    <!-- Orbit Glow -->
+    <radialGradient id="orbitGlow" cx="50%" cy="15%" r="65%">
+      <stop offset="0%" stop-color="#FFB800" stop-opacity="0.16" />
+      <stop offset="45%" stop-color="#FFB800" stop-opacity="0.05" />
+      <stop offset="100%" stop-color="#07080A" stop-opacity="0" />
+    </radialGradient>
+
+    <linearGradient id="goldAccent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFB800" stop-opacity="0" />
+      <stop offset="50%" stop-color="#FFB800" stop-opacity="0.85" />
+      <stop offset="100%" stop-color="#FFB800" stop-opacity="0" />
+    </linearGradient>
+
+    <radialGradient id="beamMask" cx="50%" cy="50%" r="55%">
+      <stop offset="30%" stop-color="#FFFFFF" stop-opacity="1" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
+    </radialGradient>
+    <mask id="fadeMask">
+      <rect width="1200" height="320" fill="url(#beamMask)" />
+    </mask>
+  </defs>
+
+  <!-- Base Dark Canvas (#07080A) -->
+  <rect x="1" y="1" width="1198" height="318" rx="14" fill="#07080A" stroke="#FFFFFF" stroke-opacity="0.1" stroke-width="1" />
+  <rect x="1" y="1" width="1198" height="318" rx="14" fill="url(#flutedBeams)" mask="url(#fadeMask)" />
+  <rect x="1" y="1" width="1198" height="318" rx="14" fill="url(#orbitGlow)" />
+
+  <!-- Top Gold Hairline -->
+  <rect x="220" y="1" width="760" height="1.5" fill="url(#goldAccent)" />
+
+  <!-- Corner Handles (6px gold squares like Decorations.tsx) -->
+  <rect x="-2" y="-2" width="6" height="6" fill="#FFB800" transform="translate(14,14)" />
+  <rect x="-2" y="-2" width="6" height="6" fill="#FFB800" transform="translate(1182,14)" />
+  <rect x="-2" y="-2" width="6" height="6" fill="#FFB800" transform="translate(14,302)" />
+  <rect x="-2" y="-2" width="6" height="6" fill="#FFB800" transform="translate(1182,302)" />
+
+  <!-- Top Left TechTag -->
+  <rect x="44" y="34" width="224" height="26" rx="5" fill="#FFB800" fill-opacity="0.1" stroke="#FFB800" stroke-opacity="0.35" stroke-width="1" />
+  <text x="156" y="51" text-anchor="middle" fill="#FFB800" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', monospace" font-size="11" font-weight="700" letter-spacing="1.4">
+    RICARDO DINIZ MENDES
+  </text>
+
+  <!-- Top Right Ghost Tags -->
+  <rect x="782" y="34" width="170" height="26" rx="5" fill="#FFFFFF" fill-opacity="0.03" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="1" />
+  <text x="867" y="51" text-anchor="middle" fill="#D1D5DB" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', monospace" font-size="10.5" letter-spacing="1.2">
+    [UFMA · UNIFESSPA]
+  </text>
+
+  <rect x="964" y="34" width="192" height="26" rx="5" fill="#FFFFFF" fill-opacity="0.03" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="1" />
+  <text x="1060" y="51" text-anchor="middle" fill="#D1D5DB" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', monospace" font-size="10.5" letter-spacing="1.2">
+    [RAG &amp; LLM ARCHITECT]
+  </text>
+
+  <!-- Giant Outlined Watermark (Hero / Footer Signature) -->
+  <text x="600" y="218" text-anchor="middle" fill="none" stroke="#FFFFFF" stroke-opacity="0.055" stroke-width="2" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="158" font-weight="900" letter-spacing="18">
+    RICARDO DM
+  </text>
+
+  <!-- Main Headline -->
+  <text x="600" y="148" text-anchor="middle" fill="#FFFFFF" font-family="'Inter', 'SF Pro Display', -apple-system, BlinkMacSystemFont, sans-serif" font-size="44" font-weight="700" letter-spacing="-0.8">
+    Engenheiro de IA &amp; Software Developer
+  </text>
+
+  <!-- Subheadline with Gold Accents -->
+  <text x="600" y="186" text-anchor="middle" fill="#D1D5DB" font-family="'Inter', -apple-system, BlinkMacSystemFont, sans-serif" font-size="17" font-weight="400">
+    Projetando <tspan fill="#FFB800" font-weight="600">Arquiteturas RAG</tspan>, pipelines de dados para LLMs e <tspan fill="#FFB800" font-weight="600">interfaces de alto impacto</tspan>.
+  </text>
+
+  <!-- HUD Bottom Strip Pill (from HeroSection.tsx) -->
+  <rect x="230" y="242" width="740" height="38" rx="19" fill="#0C0E12" fill-opacity="0.88" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="1" />
+  <circle cx="258" cy="261" r="4" fill="#FFB800" />
+  <text x="272" y="265" fill="#E5E7EB" font-family="'JetBrains Mono', 'SF Mono', monospace" font-size="11" font-weight="600" letter-spacing="1.2">
+    STATUS: ATIVO
+  </text>
+  <line x1="386" y1="252" x2="386" y2="270" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="1" />
+  <text x="668" y="265" text-anchor="middle" fill="#9CA3AF" font-family="'JetBrains Mono', 'SF Mono', monospace" font-size="11" letter-spacing="1.1">
+    MESTRADO IA (UFMA)  ·  4× REGISTROS INPI  ·  MARATONA SBC (ICPC)
+  </text>
+</svg>

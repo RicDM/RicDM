@@ -1,0 +1,26 @@
+<svg width="100%" viewBox="0 0 1200 170" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- Signature Gold Dot Grid (SkillsSection & FooterSection) -->
+    <pattern id="goldDots" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#000000" fill-opacity="0.14" />
+    </pattern>
+  </defs>
+
+  <!-- Signature Gold Card (#FFB800) -->
+  <rect x="0" y="0" width="1200" height="170" rx="14" fill="#FFB800" />
+  <rect x="0" y="0" width="1200" height="170" rx="14" fill="url(#goldDots)" />
+
+  <!-- Top HUD Bar -->
+  <text x="40" y="34" fill="#1A1A1A" font-family="'JetBrains Mono', 'SF Mono', monospace" font-size="11" font-weight="700" letter-spacing="1.5">
+    [04 // ENGENHARIA DE IA &amp; FULL-STACK]
+  </text>
+  <text x="1160" y="34" text-anchor="end" fill="#1A1A1A" fill-opacity="0.8" font-family="'JetBrains Mono', 'SF Mono', monospace" font-size="11" font-weight="700" letter-spacing="1.2">
+    BRASÍLIA (GMT-3) · SÃO LUÍS, MA
+  </text>
+  <line x1="40" y1="48" x2="1160" y2="48" stroke="#1A1A1A" stroke-opacity="0.18" stroke-width="1" />
+
+  <!-- Giant Outlined Typography (FooterSection.tsx) -->
+  <text x="600" y="148" text-anchor="middle" fill="none" stroke="#1A1A1A" stroke-opacity="0.42" stroke-width="2.2" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="118" font-weight="900" letter-spacing="8">
+    RICARDO DM
+  </text>
+</svg>

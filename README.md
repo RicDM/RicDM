@@ -1,100 +1,64 @@
-<!-- Banner Principal com Estética Liquid Glass (Black & Yellow) -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=blur&height=600&color=FFB800&text=Ricardo%20Diniz&reversal=false&textBg=false&fontAlign=50&fontAlignY=50&descAlign=0&descAlignY=0" />
+  <img src="./assets/header.svg" width="100%" alt="Ricardo Diniz Mendes — Engenheiro de IA & Full-Stack" />
 </div>
 
 <br>
 
 <div align="center">
-  <h4 style="color: #FFD700;"><i>"Criando interfaces de alto impacto impulsionadas por Inteligência Artificial."</i></h4>
+  <img src="./assets/pillars.svg" width="100%" alt="Pilares Técnicos: Arquitetura RAG, Data Pipelines & Full-Stack" />
 </div>
 
-<br><br>
-
-<!-- Bloco sobre mim estilo minimalista -->
-<table align="center" width="100%" border="0" cellpadding="10" cellspacing="0">
-  <tr>
-    <td width="50%" valign="top">
-      <h3 align="left">⟡ Sobre a Minha Abordagem</h3>
-      <p align="left">
-        Desenvolvedor Frontend especializado em integrar o melhor do design e performance com soluções de Inteligência Artificial de ponta. Tenho forte experiência em criar aplicações ricas e escalar sistemas alimentados por LLMs, RAG (Retrieval-Augmented Generation) e IA Generativa.
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3 align="left">⟡ Foco Atual</h3>
-      <ul align="left">
-        <li>Integração de LLMs e Agentes em Aplicações Web</li>
-        <li>Arquiteturas de RAG (Retrieval-Augmented Generation)</li>
-        <li>Desenvolvimento Frontend Avançado (React, Next.js)</li>
-      </ul>
-    </td>
-  </tr>
-</table>
-
-<br>
-
----
-
-<br>
-
-<!-- Stack de Tecnologias (Preto com logos em Amarelo/Dourado para dar o efeito limpo e Premium) -->
-<h3 align="center">⟡ Core Stack ⟡</h3>
 <br>
 
 <div align="center">
-  <!-- Frontend -->
-  <img src="https://img.shields.io/badge/TypeScript-000000?style=for-the-badge&logo=typescript&logoColor=FFD700" />
-  <img src="https://img.shields.io/badge/React-000000?style=for-the-badge&logo=react&logoColor=FFD700" />
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=FFD700" />
-  <img src="https://img.shields.io/badge/Tailwind-000000?style=for-the-badge&logo=tailwindcss&logoColor=FFD700" />
+  <sub><code>[ CORE STACK ]</code></sub>
   <br><br>
-  <!-- AI / Backend -->
-  <img src="https://img.shields.io/badge/Python-000000?style=for-the-badge&logo=python&logoColor=FFD700" />
-  <img src="https://img.shields.io/badge/OpenAI-000000?style=for-the-badge&logo=openai&logoColor=FFD700" />
-  <img src="https://img.shields.io/badge/LangChain-000000?style=for-the-badge&logo=langchain&logoColor=FFD700" />
-  <img src="https://img.shields.io/badge/HuggingFace-000000?style=for-the-badge&logo=huggingface&logoColor=FFD700" />
-</div>
-
-<br><br>
-
----
-
-<br>
-
-<!-- Estatísticas com tema transparente (estética glassmorphism/clean 100% transparente) -->
-<h3 align="center">⟡ Analytics ⟡</h3>
-<br>
-
-<div align="center">
-  <table border="0">
-    <tr>
-      <td align="center">
-        <!-- Card Transparente para efeito Clean/Glass. Títulos e ícones em Amarelo, texto em Cinza claro. -->
-        <img src="https://github-readme-stats.vercel.app/api?username=SEU_USUARIO&show_icons=true&theme=transparent&hide_border=true&title_color=FFD700&text_color=cccccc&icon_color=FFD700&bg_color=00000000" alt="Estatísticas Principais" />
-      </td>
-      <td align="center">
-        <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU_USUARIO&layout=compact&theme=transparent&hide_border=true&title_color=FFD700&text_color=cccccc&bg_color=00000000" alt="Linguagens" />
-      </td>
-    </tr>
-  </table>
-</div>
-
-<br><br>
-
----
-
-<br>
-
-<!-- Contatos -->
-<div align="center">
-  <p><b>Vamos construir o futuro da IA juntos.</b></p>
-  <a href="www.linkedin.com/in/ricardodm-dev"><img src="https://img.shields.io/badge/LinkedIn-%23000000.svg?style=for-the-badge&logo=linkedin&logoColor=FFD700" alt="LinkedIn" /></a>
-  <a href="mailto:ricardodm.dev@gmail.com"><img src="https://img.shields.io/badge/Email-%23000000.svg?style=for-the-badge&logo=gmail&logoColor=FFD700" alt="Email" /></a>
-  <a href="https://ricardo-dm-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=FFD700" alt="Portfolio" /></a>
+  <img src="https://img.shields.io/badge/Python-08090C?style=flat-square&logo=python&logoColor=FFB800" alt="Python" />
+  <img src="https://img.shields.io/badge/TypeScript-08090C?style=flat-square&logo=typescript&logoColor=FFB800" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/OpenAI-08090C?style=flat-square&logo=openai&logoColor=FFB800" alt="OpenAI" />
+  <img src="https://img.shields.io/badge/LangChain-08090C?style=flat-square&logo=langchain&logoColor=FFB800" alt="LangChain" />
+  <img src="https://img.shields.io/badge/LlamaIndex-08090C?style=flat-square&logo=llamaindex&logoColor=FFB800" alt="LlamaIndex" />
+  <img src="https://img.shields.io/badge/HuggingFace-08090C?style=flat-square&logo=huggingface&logoColor=FFB800" alt="HuggingFace" />
+  <br>
+  <img src="https://img.shields.io/badge/FastAPI-08090C?style=flat-square&logo=fastapi&logoColor=FFB800" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/Node.js-08090C?style=flat-square&logo=nodedotjs&logoColor=FFB800" alt="Node.js" />
+  <img src="https://img.shields.io/badge/PostgreSQL-08090C?style=flat-square&logo=postgresql&logoColor=FFB800" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/Docker-08090C?style=flat-square&logo=docker&logoColor=FFB800" alt="Docker" />
+  <img src="https://img.shields.io/badge/React-08090C?style=flat-square&logo=react&logoColor=FFB800" alt="React" />
+  <img src="https://img.shields.io/badge/Next.js-08090C?style=flat-square&logo=nextdotjs&logoColor=FFB800" alt="Next.js" />
+  <img src="https://img.shields.io/badge/Vue.js-08090C?style=flat-square&logo=vuedotjs&logoColor=FFB800" alt="Vue.js" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-08090C?style=flat-square&logo=tailwindcss&logoColor=FFB800" alt="Tailwind CSS" />
+  <img src="https://img.shields.io/badge/React_Native-08090C?style=flat-square&logo=react&logoColor=FFB800" alt="React Native" />
 </div>
 
 <br>
-<!-- Rodapé minimalista (Black/Dark Yellow) -->
+
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=000000&height=80&section=footer" alt="Footer" />
+  <sub><code>[ GITHUB ANALYTICS ]</code></sub>
+  <br><br>
+  <img height="155em" src="https://github-readme-stats.vercel.app/api?username=RicDM&show_icons=true&theme=transparent&hide_border=true&title_color=FFB800&text_color=9CA3AF&icon_color=FFB800&bg_color=00000000" alt="GitHub Stats" />
+  <img height="155em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RicDM&layout=compact&theme=transparent&hide_border=true&title_color=FFB800&text_color=9CA3AF&bg_color=00000000" alt="Top Languages" />
+</div>
+
+<br>
+
+<div align="center">
+  <a href="https://ricardo-dm-portfolio.vercel.app/">
+    <img src="https://img.shields.io/badge/Portfolio-08090C?style=flat-square&logo=vercel&logoColor=FFB800" alt="Portfolio" />
+  </a>
+  <a href="https://www.linkedin.com/in/ricardodm-dev">
+    <img src="https://img.shields.io/badge/LinkedIn-08090C?style=flat-square&logo=linkedin&logoColor=FFB800" alt="LinkedIn" />
+  </a>
+  <a href="http://lattes.cnpq.br/0403780675298850">
+    <img src="https://img.shields.io/badge/Curr%C3%ADculo_Lattes-08090C?style=flat-square&logo=academia&logoColor=FFB800" alt="Currículo Lattes" />
+  </a>
+  <a href="mailto:ricardodm.dev@gmail.com">
+    <img src="https://img.shields.io/badge/ricardodm.dev%40gmail.com-08090C?style=flat-square&logo=gmail&logoColor=FFB800" alt="Email" />
+  </a>
+</div>
+
+<br>
+
+<div align="center">
+  <img src="./assets/footer.svg" width="100%" alt="Ricardo DM" />
 </div>
